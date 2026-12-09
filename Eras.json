@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ancient era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Classical era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Medieval era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Renaissance era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Industrial era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Modern era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Atomic era",
+    "startingGold": 200000
+  },
+  {
+    "name": "Information era",
+    "startingGold": 200000
+  }
+]
