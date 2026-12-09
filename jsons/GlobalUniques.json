@@ -1,6 +1,10 @@
+
 {
-  "uniques": [
-    "[+900]% Strength <for [Military] units>",
-    "[+20] Movement <for [Military] units>"
+  "name": "GlobalUniques",
+  "uniques": [],
+  "unitUniques": [
+    "[+900]% Strength <for [{Military} {France} {Human player}] units>",
+    "[+20] Movement <for [{Military} {France} {Human player}] units>",
+    "[4] additional attacks per turn <for [{Military} {France} {Human player}] units>"
   ]
 }
