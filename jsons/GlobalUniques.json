@@ -1,7 +1,9 @@
 
 {
   "name": "GlobalUniques",
-  "uniques": [],
+  "uniques":"uniques": [
+  "Gain [200000] [Gold] <upon entering the [Ancient era]> <for [France] Civilizations>"
+] ,
   "unitUniques": [
     "[+900]% Strength <for [{Military} {France} {Human player}] units>",
     "[+20] Movement <for [{Military} {France} {Human player}] units>",
