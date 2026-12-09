@@ -1,6 +1,9 @@
 {
+  "name": "GlobalUniques",
   "uniques": [
     "[+900]% Strength <for [Military] units> <for [Human player] Civilizations>",
-    "[+20] Movement <for [Military] units> <for [Human player] Civilizations>"
+    "[+20] Movement <for [Military] units> <for [Human player] Civilizations>",
+    "[4] additional attacks per turn <for [Military] units> <for [Human player] Civilizations>"
   ]
+}
 }
