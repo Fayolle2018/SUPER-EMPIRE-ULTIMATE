@@ -21,7 +21,7 @@
     "uniqueName": "Ancien Régime",
     "uniques": [
       "[+2 Culture] [in all cities] <before discovering [Steam Power]>",
-      "[-100]% tile improvement construction time"
+      "[-100]% construction time for [All] improvements"
     ],
     "cities": [
       "Paris", "Orleans", "Lyon", "Troyes", "Tours", "Marseille",
