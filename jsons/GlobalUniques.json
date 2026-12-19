@@ -7,6 +7,7 @@
   "unitUniques": [
     "[+900]% Strength <for [{Military} {France} {Human player}] units>",
     "[+40] Movement <for [{Military} {France} {Human player}] units>",
-    "[9] additional attacks per turn <for [{Military} {France} {Human player}] units>"
+    "[9] additional attacks per turn <for [{Military} {France} {Human player}] units>",
+    "[+40] Movement <for [{Worker} {France} {Human player}] units>"
   ]
 }
