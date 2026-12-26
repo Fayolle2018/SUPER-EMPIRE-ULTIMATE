@@ -1,0 +1,12 @@
+
+[
+  {
+    "name": "Warrior",
+    "_mergeAction": {
+      "action": "TRY_INJECT"
+    },
+    "uniques": [
+      "Limited to [2] per Civilization"
+    ]
+  }
+]
